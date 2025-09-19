@@ -1,0 +1,13 @@
+pandas
+numpy
+plotly
+streamlit
+requests
+ollama
+matplotlib
+seaborn
+scikit-learn
+jupyter
+pathlib
+os
+
