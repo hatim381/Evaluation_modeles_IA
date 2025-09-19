@@ -1,0 +1,953 @@
+type,difficulty,category,question,correct_answer,incorrect_answers,question_with_choices,correct_answer_label,llama3.2_answer,llama3.2_response_time,gemma_answer,gemma_response_time,llama3.2_correct,gemma_correct
+multiple,hard,Entertainment: Video Games,"What is the 4th boss in the 1997 video game ""Crash Bandicoot 2: Cortex Strikes Back""?",Dr. N. Gin,"['Dr. Neo Cortex', 'Komodo Brothers', 'Tiny Tiger']","What is the 4th boss in the 1997 video game ""Crash Bandicoot 2: Cortex Strikes Back""?
+-A: Tiny Tiger
+-B: Dr. Neo Cortex
+-C: Dr. N. Gin
+-D: Komodo Brothers",C,A,50.78416017299992,B,14.941734873999962,False,False
+multiple,easy,Entertainment: Film,What was Dorothy's surname in 'The Wizard Of Oz'?,Gale,"['Perkins', 'Day', 'Parker']","What was Dorothy's surname in 'The Wizard Of Oz'?
+-A: Day
+-B: Parker
+-C: Gale
+-D: Perkins",C,C,1.1868467609999698,D,0.3032211469999311,True,False
+multiple,easy,Entertainment: Video Games,"In the video game ""Postal 2"", what is the name of Postal Dude's dog?",Champ,"['Snoopy', 'Krotchy', 'Duke']","In the video game ""Postal 2"", what is the name of Postal Dude's dog?
+-A: Duke
+-B: Krotchy
+-C: Champ
+-D: Snoopy",C,B,1.5384107090000043,D,0.3504081989999577,False,False
+multiple,medium,Entertainment: Japanese Anime & Manga,"Ikki Kurogane is known by what nickname at the beginning of ""Chivalry of a Failed Knight""?",Worst One,"['Another One', 'Blazer', 'Princess']","Ikki Kurogane is known by what nickname at the beginning of ""Chivalry of a Failed Knight""?
+-A: Princess
+-B: Worst One
+-C: Blazer
+-D: Another One",B,B,1.7740731320000125,D,0.3573768960000052,True,False
+multiple,medium,Science: Computers,On which day did the World Wide Web go online?,"December 20, 1990","['December 17, 1996', 'November 12, 1990', 'November 24, 1995']","On which day did the World Wide Web go online?
+-A: December 20, 1990
+-B: November 24, 1995
+-C: November 12, 1990
+-D: December 17, 1996",A,A,1.9669878629999855,D,0.4761381719999917,True,False
+multiple,medium,Animals,What is the scientific name of the Common Chimpanzee?,Pan troglodytes,"['Gorilla gorilla', 'Pan paniscus', 'Panthera leo']","What is the scientific name of the Common Chimpanzee?
+-A: Gorilla gorilla
+-B: Pan paniscus
+-C: Panthera leo
+-D: Pan troglodytes",D,D,1.6202128040000616,D,0.3483819179999727,True,True
+multiple,medium,Vehicles,"Which animal features on the logo for Abarth, the motorsport division of Fiat?",Scorpion,"['Snake', 'Bull', 'Horse']","Which animal features on the logo for Abarth, the motorsport division of Fiat?
+-A: Bull
+-B: Scorpion
+-C: Horse
+-D: Snake",B,B,1.4512554169999703,A,0.3019336480000447,True,False
+multiple,medium,Entertainment: Video Games,"What is not a playable race in ""Final Fantasy XIV: A Realm Reborn""?",Hume,"[""Miqo'te"", 'Lalafell', 'Roegadyn']","What is not a playable race in ""Final Fantasy XIV: A Realm Reborn""?
+-A: Roegadyn
+-B: Hume
+-C: Lalafell
+-D: Miqo'te",B,B,1.740555979000078,D,0.377090542000019,True,False
+multiple,easy,Entertainment: Video Games,Which water-type Pokémon starter was introduced in the 4th generation of the series?,Piplup,"['Totodile', 'Oshawott', 'Mudkip']","Which water-type Pokémon starter was introduced in the 4th generation of the series?
+-A: Mudkip
+-B: Oshawott
+-C: Totodile
+-D: Piplup",D,C,1.663091164999969,A,0.3771009620000995,False,False
+multiple,medium,Entertainment: Video Games,"In the game ""Terraria"", which of these bosses are pre-hardmode bosses?",Eye of Cthulhu,"['Plantera', 'Skeletron Prime', 'The Destroyer']","In the game ""Terraria"", which of these bosses are pre-hardmode bosses?
+-A: Skeletron Prime
+-B: The Destroyer
+-C: Plantera
+-D: Eye of Cthulhu",D,D,1.7454689479999388,D,0.3887995999999702,True,True
+multiple,medium,Entertainment: Japanese Anime & Manga,"The character Momonga from the ""Overlord"" series orders his servants to call him by what name?",Ainz Ooal Gown,"['Master', 'Yggdrasil', 'Kugane Maruyama']","The character Momonga from the ""Overlord"" series orders his servants to call him by what name?
+-A: Kugane Maruyama
+-B: Master
+-C: Yggdrasil
+-D: Ainz Ooal Gown",D,B,2.0024652560000504,D,0.4063572759999942,False,True
+boolean,medium,Politics,"The State of Queensland, Australia voted NO to a referendum for daylight savings in 1992.",True,['False'],"The State of Queensland, Australia voted NO to a referendum for daylight savings in 1992.
+-A: True
+-B: False",A,A,1.2046700070000045,A,0.3132770949999894,True,True
+multiple,medium,Entertainment: Video Games,Which of these is NOT a name of a city in the main island of PLAYERUNKNOWN'S BATTLEGROUNDS?,Belushya Guba,"['Yasnaya Polyana', 'Pochinki', 'Georgopol']","Which of these is NOT a name of a city in the main island of PLAYERUNKNOWN'S BATTLEGROUNDS?
+-A: Belushya Guba
+-B: Georgopol
+-C: Yasnaya Polyana
+-D: Pochinki",A,C,2.3895942079999486,B,0.404689846999986,False,False
+boolean,easy,Entertainment: Video Games,Rebecca Chambers does not appear in any Resident Evil except for the original Resident Evil and the Gamecube remake.,False,['True'],"Rebecca Chambers does not appear in any Resident Evil except for the original Resident Evil and the Gamecube remake.
+-A: False
+-B: True",A,A,1.3298055419999173,A,0.3015894180000487,True,True
+multiple,medium,Entertainment: Video Games,"In Touhou 12: Undefined Fantastic Object, which of these was not a playable character?",Izayoi Sakuya,"['Hakurei Reimu', 'Kirisame Marisa', 'Kochiya Sanae']","In Touhou 12: Undefined Fantastic Object, which of these was not a playable character?
+-A: Izayoi Sakuya
+-B: Kochiya Sanae
+-C: Kirisame Marisa
+-D: Hakurei Reimu",A,B,2.039565738999954,D,0.4209488129999954,False,False
+multiple,medium,Entertainment: Video Games,What American city was featured in the 1999 PC game Midtown Madness?,Chicago,"['Washington D.C.', 'San Francisco', 'New York City']","What American city was featured in the 1999 PC game Midtown Madness?
+-A: San Francisco
+-B: Chicago
+-C: Washington D.C.
+-D: New York City",B,B,1.6134041640000305,D,0.3810230309999269,True,False
+multiple,medium,Entertainment: Music,What's the most common time signature for rock songs?,4/4,"['1/2', '8/12', '2/4']","What's the most common time signature for rock songs?
+-A: 4/4
+-B: 2/4
+-C: 8/12
+-D: 1/2",A,A,1.5512309469999082,C,0.3390463709999949,True,False
+boolean,medium,General Knowledge,"The commercial UK channel ITV stands for ""International Television"".",False,['True'],"The commercial UK channel ITV stands for ""International Television"".
+-A: True
+-B: False",B,B,0.9117818360000456,A,0.2761298639999268,True,False
+multiple,medium,Entertainment: Television,"How many seasons did the TV show ""Donkey Kong Country"" last?",2,"['1', '4', '5']","How many seasons did the TV show ""Donkey Kong Country"" last?
+-A: 1
+-B: 4
+-C: 2
+-D: 5",C,C,1.5239884929999334,A,0.3164449340000601,True,False
+multiple,medium,Entertainment: Video Games,Which of the following games was not a launch title for the Nintendo Gamecube?,Super Mario Sunshine,"['Luigi’s Mansion', 'Star Wars Rogue Squadron II', 'Disney’s Tarzan Untamed']","Which of the following games was not a launch title for the Nintendo Gamecube?
+-A: Star Wars Rogue Squadron II
+-B: Disney’s Tarzan Untamed
+-C: Super Mario Sunshine
+-D: Luigi’s Mansion",C,C,2.006179866000025,D,0.3794244620000881,True,False
+multiple,medium,Science: Mathematics,What is the alphanumeric representation of the imaginary number?,i,"['e', 'n', 'x']","What is the alphanumeric representation of the imaginary number?
+-A: n
+-B: i
+-C: e
+-D: x",B,B,1.8164483299999572,D,0.3377202599999691,True,False
+multiple,medium,Geography,What island in the Canary Islands was the scene of one of the worst air disasters in history with the collision of two jumbo jets?,Tenerife,"['Fuerteventura', 'Gran Canaria', 'Maui']","What island in the Canary Islands was the scene of one of the worst air disasters in history with the collision of two jumbo jets?
+-A: Gran Canaria
+-B: Maui
+-C: Tenerife
+-D: Fuerteventura",C,C,1.9195158940000283,A,0.3833110509999642,True,False
+multiple,medium,Entertainment: Music,What is the last song on the first Panic! At the Disco album?,"Build God, Then We'll Talk","['Nails for Breakfast, Tacks for Snacks', 'I Write Sins Not Tragedies', 'Lying Is The Most Fun A Girl Can Have Without Taking Her Clothes Off']","What is the last song on the first Panic! At the Disco album?
+-A: Nails for Breakfast, Tacks for Snacks
+-B: Build God, Then We'll Talk
+-C: Lying Is The Most Fun A Girl Can Have Without Taking Her Clothes Off
+-D: I Write Sins Not Tragedies",B,D,2.418833546999963,D,0.5002685470000188,False,False
+multiple,hard,Art,Painter Piet Mondrian (1872 - 1944) was a part of what movement?,Neoplasticism,"['Precisionism', 'Cubism', 'Impressionism']","Painter Piet Mondrian (1872 - 1944) was a part of what movement?
+-A: Impressionism
+-B: Cubism
+-C: Precisionism
+-D: Neoplasticism",D,D,1.6562032220000449,D,0.3707237039999427,True,True
+multiple,hard,Entertainment: Comics,"In the ""Archie"" comics, who was Jughead's first girlfriend?",Joani,"['Ethel', 'Debbi', 'Margret']","In the ""Archie"" comics, who was Jughead's first girlfriend?
+-A: Joani
+-B: Debbi
+-C: Margret
+-D: Ethel",A,B,1.528899672999955,A,0.3313617310000154,False,True
+boolean,easy,Entertainment: Video Games,The Kerbol System (from Kerbal Space Program) includes a Saturn analogue.,False,['True'],"The Kerbol System (from Kerbal Space Program) includes a Saturn analogue.
+-A: False
+-B: True",A,B,1.0741280019999522,A,0.3018847280000045,False,True
+multiple,medium,General Knowledge,"Which slogan did the fast food company, McDonald's, use before their ""I'm Lovin' It"" slogan?",We Love to See You Smile,"['Why Pay More!?', 'Have It Your Way', 'Making People Happy Through Food']","Which slogan did the fast food company, McDonald's, use before their ""I'm Lovin' It"" slogan?
+-A: We Love to See You Smile
+-B: Making People Happy Through Food
+-C: Why Pay More!?
+-D: Have It Your Way",A,A,2.109970231000034,C,0.4355226000000129,True,False
+boolean,easy,Science & Nature,All planets in the Solar System orbit the Sun.,True,['False'],"All planets in the Solar System orbit the Sun.
+-A: False
+-B: True",B,B,0.883848735000015,A,0.2574568969999973,True,False
+multiple,easy,Geography,Which city is the capital of the United States of America?,Washington D.C,"['Seattle', 'Albany', 'Los Angeles']","Which city is the capital of the United States of America?
+-A: Los Angeles
+-B: Seattle
+-C: Albany
+-D: Washington D.C",D,D,1.3197489189999487,D,0.3246524930000305,True,True
+multiple,easy,Geography,What is the largest country in the world ?,Russian Federation,"['China', 'Canada', 'Brazil']","What is the largest country in the world ?
+-A: Canada
+-B: Brazil
+-C: Russian Federation
+-D: China",C,C,1.1184253850000232,D,0.2946419789999481,True,False
+multiple,medium,Geography,Kuala Lumpur is the capital of which country?,Malaysia,"['Indonesia', 'Singapore', 'Thailand']","Kuala Lumpur is the capital of which country?
+-A: Singapore
+-B: Malaysia
+-C: Thailand
+-D: Indonesia",B,B,1.1400989609999217,B,0.2877123110000639,True,True
+multiple,hard,Sports,The Mazda 787B won the 24 Hours of Le Mans in what year?,1991,"['1990', '2000', '1987']","The Mazda 787B won the 24 Hours of Le Mans in what year?
+-A: 2000
+-B: 1991
+-C: 1990
+-D: 1987",B,D,2.955014934000019,A,0.4127191549999907,False,False
+multiple,easy,Entertainment: Film,"The 2002 film ""28 Days Later"" is mainly set in which European country?",United Kingdom,"['France', 'Italy', 'Germany']","The 2002 film ""28 Days Later"" is mainly set in which European country?
+-A: Germany
+-B: France
+-C: United Kingdom
+-D: Italy",C,C,1.8146343140000452,C,0.3543388960000584,True,True
+multiple,medium,Science: Gadgets,In what year was the Oculus Rift revealed to the public through a Kickstarter campaign?,2012,"['2010', '2011', '2013']","In what year was the Oculus Rift revealed to the public through a Kickstarter campaign?
+-A: 2013
+-B: 2010
+-C: 2011
+-D: 2012",D,A,2.500881024000023,C,0.3897235099999534,False,False
+multiple,hard,History,What was the name of the German offensive operation in October 1941 to take Moscow before winter?,Operation Typhoon,"['Operation Sunflower', 'Operation Barbarossa', 'Case Blue']","What was the name of the German offensive operation in October 1941 to take Moscow before winter?
+-A: Case Blue
+-B: Operation Barbarossa
+-C: Operation Typhoon
+-D: Operation Sunflower",C,C,2.1790727700000616,D,0.3736865929998885,True,False
+multiple,medium,Entertainment: Video Games,"In Terraria, which of the following items does the Martian Saucer mini-boss NOT drop?",Drill Containment Unit,"['Anti-Gravity Hook', 'Influx Waver', 'Cosmic Car Key']","In Terraria, which of the following items does the Martian Saucer mini-boss NOT drop?
+-A: Drill Containment Unit
+-B: Cosmic Car Key
+-C: Influx Waver
+-D: Anti-Gravity Hook",A,B,2.02089176700008,D,0.39316278900003,False,False
+multiple,easy,General Knowledge,How many furlongs are there in a mile?,Eight,"['Two', 'Four', 'Six']","How many furlongs are there in a mile?
+-A: Eight
+-B: Four
+-C: Six
+-D: Two",A,B,1.2076513490000025,D,0.3041531070000474,False,False
+multiple,easy,Entertainment: Music,"Which English guitarist has the nickname ""Slowhand""?",Eric Clapton,"['Mark Knopfler', 'Jeff Beck', 'Jimmy Page']","Which English guitarist has the nickname ""Slowhand""?
+-A: Jimmy Page
+-B: Mark Knopfler
+-C: Eric Clapton
+-D: Jeff Beck",C,C,1.430442740999979,B,0.3348941010000317,True,False
+multiple,hard,Animals,What type of creature is a Bonobo?,Ape,"['Lion', 'Parrot', 'Wildcat']","What type of creature is a Bonobo?
+-A: Ape
+-B: Lion
+-C: Wildcat
+-D: Parrot",A,A,1.1827966340000555,A,0.285995721000063,True,True
+multiple,easy,Entertainment: Video Games,"Who created the indie adventure game ""Night in the Woods""?",Alec Holowka,"['Ron Gilbert', 'Tim Schafer', 'Tommy Refenes']","Who created the indie adventure game ""Night in the Woods""?
+-A: Tommy Refenes
+-B: Alec Holowka
+-C: Ron Gilbert
+-D: Tim Schafer",B,B,1.5227245540000922,D,0.3419874889999619,True,False
+multiple,hard,Entertainment: Film,"In Big Hero 6, what were Baymax's motions modeled after?",Baby penguins,"['Baby monkeys', 'Baby ostriches', 'Baby bears']","In Big Hero 6, what were Baymax's motions modeled after?
+-A: Baby monkeys
+-B: Baby bears
+-C: Baby ostriches
+-D: Baby penguins",D,A,1.5424583420000315,A,0.3311234130000002,False,False
+multiple,hard,Entertainment: Video Games,Which car did not appear in the 2002 Lego Game: Drome Racers?,Wasp,"['Raptor', 'Hornet', 'Behemoth']","Which car did not appear in the 2002 Lego Game: Drome Racers?
+-A: Hornet
+-B: Raptor
+-C: Wasp
+-D: Behemoth",C,A,1.5614890370000012,D,0.3670453640000914,False,False
+multiple,medium,Entertainment: Video Games,"In the Mario Kart and Smash Bros. Games, Princess Rosalina is considered what weight class?",Heavy,"['Medium', 'Light', 'Light-Medium']","In the Mario Kart and Smash Bros. Games, Princess Rosalina is considered what weight class?
+-A: Heavy
+-B: Light-Medium
+-C: Medium
+-D: Light",A,B,1.563627428000018,A,0.3616642549999369,False,True
+multiple,medium,Entertainment: Television,Who was the winner of the 2016 WWE Royal Rumble?,Triple H,"['Roman Reigns', 'AJ Styles', 'Dean Ambrose']","Who was the winner of the 2016 WWE Royal Rumble?
+-A: Dean Ambrose
+-B: AJ Styles
+-C: Roman Reigns
+-D: Triple H",D,C,1.4653589050000164,D,0.3465399189999516,False,True
+multiple,medium,Entertainment: Music,Which of the following music bands is not from Finland?,Sabaton,"['Apocalyptica', 'Waltari', 'Lordi']","Which of the following music bands is not from Finland?
+-A: Apocalyptica
+-B: Waltari
+-C: Sabaton
+-D: Lordi",C,B,1.3979631060000202,C,0.3336375900000803,False,True
+multiple,medium,Entertainment: Video Games,"Which one of the first four titles of the ""Grand Theft Auto"" franchise started the series of iconic image grid cover arts?",Grand Theft Auto III,"['Grand Theft Auto', 'Grand Theft Auto II', 'Grand Theft Auto Vice City']","Which one of the first four titles of the ""Grand Theft Auto"" franchise started the series of iconic image grid cover arts?
+-A: Grand Theft Auto Vice City
+-B: Grand Theft Auto II
+-C: Grand Theft Auto
+-D: Grand Theft Auto III",D,C,2.0611553599999297,D,0.4148202139999739,False,True
+multiple,easy,Entertainment: Board Games,How many pieces are there on the board at the start of a game of chess?,32,"['16', '20', '36']","How many pieces are there on the board at the start of a game of chess?
+-A: 36
+-B: 32
+-C: 20
+-D: 16",B,B,1.537255431999938,A,0.3581364970000322,True,False
+multiple,medium,History,Who was the first President of the People's Republic of China?,Mao Zedong,"['Liu Shaoqi', 'Dong Biwu', 'Li Xiannian']","Who was the first President of the People's Republic of China?
+-A: Dong Biwu
+-B: Li Xiannian
+-C: Liu Shaoqi
+-D: Mao Zedong",D,A,1.5834178430000063,D,0.3465386179999541,False,True
+boolean,easy,Science: Computers,RAM stands for Random Access Memory.,True,['False'],"RAM stands for Random Access Memory.
+-A: True
+-B: False",A,A,0.8401002539999354,A,0.2422757099999444,True,True
+multiple,hard,Politics,Who is the only US president to serve two non-consecutive terms in office?,Grover Cleveland,"['James K. Polk', 'Franklin D. Roosevelt', 'Thomas Jefferson']","Who is the only US president to serve two non-consecutive terms in office?
+-A: Franklin D. Roosevelt
+-B: James K. Polk
+-C: Grover Cleveland
+-D: Thomas Jefferson",C,C,1.8562815259999752,C,0.3501957580000407,True,True
+multiple,medium,General Knowledge,Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?,Fruit Brute,"['Count Chocula', 'Franken Berry', 'Boo-Berry']","Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?
+-A: Fruit Brute
+-B: Count Chocula
+-C: Boo-Berry
+-D: Franken Berry",A,A,2.0635353399999303,D,0.411919164999972,True,False
+multiple,medium,Entertainment: Japanese Anime & Manga,"Which Japanese music group was formed to produce theme music for the anime ""Guilty Crown""?",Egoist,"['Goose house', 'Babymetal', 'Garnidelia']","Which Japanese music group was formed to produce theme music for the anime ""Guilty Crown""?
+-A: Babymetal
+-B: Garnidelia
+-C: Egoist
+-D: Goose house",C,C,1.6658272490000172,A,0.3625598260000515,True,False
+multiple,medium,General Knowledge,"Which of these words means ""idle spectator""?",Gongoozler,"['Gossypiboma', 'Jentacular', 'Meupareunia']","Which of these words means ""idle spectator""?
+-A: Gongoozler
+-B: Gossypiboma
+-C: Meupareunia
+-D: Jentacular",A,A,1.5466788600000427,D,0.3599002160000282,True,False
+multiple,medium,General Knowledge,"Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?",I. M. Pei,"['Pascale Guédot', 'Frank Gehry', 'Wang Shu']","Which famed architect, who died in 2019 aged 102, designed the glass pyramid at the Louvre museum in Paris?
+-A: Frank Gehry
+-B: Pascale Guédot
+-C: Wang Shu
+-D: I. M. Pei",D,D,2.0578153510000448,A,0.429508341000087,True,False
+multiple,hard,Entertainment: Music,Who won the 1989 Drum Corps International championships?,Santa Clara Vanguard,"['Blue Devils', 'The Academy', 'The Bluecoats']","Who won the 1989 Drum Corps International championships?
+-A: Santa Clara Vanguard
+-B: The Bluecoats
+-C: The Academy
+-D: Blue Devils",A,A,1.4127551639999183,D,0.403016717000014,True,False
+multiple,medium,General Knowledge,"Linus Pauling, one of the only winners of multiple Nobel Prizes, earned his Nobel Prizes in Chemistry and what?",Peace,"['Physics', 'Economics', 'Physiology/Medicine']","Linus Pauling, one of the only winners of multiple Nobel Prizes, earned his Nobel Prizes in Chemistry and what?
+-A: Economics
+-B: Physics
+-C: Peace
+-D: Physiology/Medicine",C,C,2.017582567999966,D,0.395405768000046,True,False
+multiple,medium,Science: Gadgets,"Which company designed the ""Betamax"" video cassette format?",Sony,"['Panasonic', 'LG', 'Fujitsu']","Which company designed the ""Betamax"" video cassette format?
+-A: Fujitsu
+-B: Sony
+-C: LG
+-D: Panasonic",B,B,1.8135126130000567,B,0.3079545660000349,True,True
+multiple,hard,Science: Computers,"Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?",Cheetah,"['Puma', 'Tiger', 'Leopard']","Released in 2001, the first edition of Apple's Mac OS X operating system (version 10.0) was given what animal code name?
+-A: Puma
+-B: Cheetah
+-C: Tiger
+-D: Leopard",B,B,1.996595522000007,A,0.4133160650000036,True,False
+multiple,easy,Science & Nature,Stars consist mainly of hydrogen and which other gas?,Helium,"['Oxygen', 'Argon', 'Nitrogen']","Stars consist mainly of hydrogen and which other gas?
+-A: Helium
+-B: Nitrogen
+-C: Argon
+-D: Oxygen",A,A,1.271856275999994,A,0.2944020720000253,True,True
+multiple,medium,Entertainment: Film,"In the 2010 Nightmare on Elm Street reboot, who played Freddy Kruger?",Jackie Earle Haley,"['Tyler Mane', 'Derek Mears', 'Gunnar Hansen']","In the 2010 Nightmare on Elm Street reboot, who played Freddy Kruger?
+-A: Tyler Mane
+-B: Gunnar Hansen
+-C: Derek Mears
+-D: Jackie Earle Haley",D,D,1.6603713090000838,D,0.3845812649999516,True,True
+multiple,easy,General Knowledge,What step in cellular respiration forms ATP?,Oxidative Phosphorylation,"['Glycolysis', 'Pyruvate Oxidation', 'Calvin Cycle']","What step in cellular respiration forms ATP?
+-A: Oxidative Phosphorylation
+-B: Calvin Cycle
+-C: Glycolysis
+-D: Pyruvate Oxidation",A,A,1.636703753000006,A,0.3347408540000742,True,True
+multiple,medium,Geography,What is the only country in the world with a flag that doesn't have four right angles?,Nepal,"['Panama', 'Angola', 'Egypt']","What is the only country in the world with a flag that doesn't have four right angles?
+-A: Panama
+-B: Nepal
+-C: Angola
+-D: Egypt",B,B,1.4025387300000602,D,0.3649455089999946,True,False
+multiple,medium,Science: Computers,What does AD stand for in relation to Windows Operating Systems? ,Active Directory,"['Alternative Drive', 'Automated Database', 'Active Department']","What does AD stand for in relation to Windows Operating Systems? 
+-A: Alternative Drive
+-B: Automated Database
+-C: Active Department
+-D: Active Directory",D,D,1.375532716000066,D,0.3269272259999525,True,True
+multiple,hard,Science & Nature,"Which of the following plastic is commonly used for window frames, gutters and drain pipes?",Polyvinylchloride (PVC) ,"['Polyethylene (PE)', 'Polypropylene (PP)', 'Polystyrene (PS)']","Which of the following plastic is commonly used for window frames, gutters and drain pipes?
+-A: Polyvinylchloride (PVC) 
+-B: Polyethylene (PE)
+-C: Polypropylene (PP)
+-D: Polystyrene (PS)",A,A,2.189864621999959,A,0.3906926030000477,True,True
+multiple,medium,Entertainment: Video Games,"Which country was Eliza ""Ash"" Cohen from ""Tom Clancy's Rainbow Six Siege"" born in?",Israel,"['United States of America', 'Mexico', 'Canada']","Which country was Eliza ""Ash"" Cohen from ""Tom Clancy's Rainbow Six Siege"" born in?
+-A: United States of America
+-B: Israel
+-C: Mexico
+-D: Canada",B,A,1.6610990479999828,B,0.3512419209999962,False,True
+multiple,medium,Entertainment: Video Games,"In ""PAYDAY 2"", what weapon has the highest base weapon damage on a per-shot basis?",HRL-7,"['Heavy Crossbow', 'Thanatos .50 cal', 'Broomstick Pistol']","In ""PAYDAY 2"", what weapon has the highest base weapon damage on a per-shot basis?
+-A: Broomstick Pistol
+-B: Thanatos .50 cal
+-C: HRL-7
+-D: Heavy Crossbow",C,B,1.9994301310000535,D,0.4025610610000285,False,False
+multiple,medium,Mythology,Hel was the daughter of which Norse Mythological figure?,Loki,"['Thor', 'Odin', 'Balder']","Hel was the daughter of which Norse Mythological figure?
+-A: Balder
+-B: Odin
+-C: Thor
+-D: Loki",D,B,1.33231939399991,A,0.3225928960000601,False,False
+multiple,easy,General Knowledge,What is Tasmania?,An Australian State,"[""A flavor of Ben and Jerry's ice-cream"", 'A Psychological Disorder', 'The Name of a Warner Brothers Cartoon Character']","What is Tasmania?
+-A: A flavor of Ben and Jerry's ice-cream
+-B: An Australian State
+-C: The Name of a Warner Brothers Cartoon Character
+-D: A Psychological Disorder",B,B,1.7561500089999529,B,0.3679317779999564,True,True
+multiple,medium,Entertainment: Comics,"In Calvin and Hobbes, what is the name of the babysitter's boyfriend?",Charlie,"['Dave', 'Charles', 'Nathaniel']","In Calvin and Hobbes, what is the name of the babysitter's boyfriend?
+-A: Charles
+-B: Charlie
+-C: Nathaniel
+-D: Dave",B,D,1.4610560979999718,D,0.3559781000000157,False,False
+multiple,medium,General Knowledge,"The Mexican Beer ""Corona"" is what type of beer?",Pale Lager,"['India Pale Ale', 'Pilfsner', 'Baltic Porter']","The Mexican Beer ""Corona"" is what type of beer?
+-A: Pilfsner
+-B: India Pale Ale
+-C: Pale Lager
+-D: Baltic Porter",C,C,1.493480591999969,D,0.3552204510000365,True,False
+multiple,medium,Entertainment: Video Games,How many playable characters were there in Street Fighter II: Champion Edition?,12,"['16', '8', '17']","How many playable characters were there in Street Fighter II: Champion Edition?
+-A: 8
+-B: 12
+-C: 16
+-D: 17",B,A,1.4129622979999112,D,0.3272896759999639,False,False
+multiple,easy,Entertainment: Video Games,"What power does Max Caulfield from ""Life is Strange"" have?",Rewinding Time,"['Invisibility', 'Telepathy', 'Super Strength']","What power does Max Caulfield from ""Life is Strange"" have?
+-A: Telepathy
+-B: Super Strength
+-C: Invisibility
+-D: Rewinding Time",D,D,1.4369143430000122,D,0.3334642240000676,True,True
+multiple,hard,Entertainment: Video Games,What is the homeworld of the Elites from Halo?,Sanghelios,"['Te', 'Doisac', 'Eayn']","What is the homeworld of the Elites from Halo?
+-A: Doisac
+-B: Eayn
+-C: Sanghelios
+-D: Te",C,C,1.4168842370000905,D,0.3203652869999587,True,False
+multiple,medium,Mythology,What is the name of the first human being in Norse mythology?,Ask,"['Asmund', 'Ake', 'Asger']","What is the name of the first human being in Norse mythology?
+-A: Asmund
+-B: Ask
+-C: Asger
+-D: Ake",B,B,1.2653431379999347,D,0.3145580389999622,True,False
+multiple,medium,History,When was the United States National Security Agency established?,"November 4, 1952","['July 26, 1908', 'July 1, 1973', 'November 25, 2002']","When was the United States National Security Agency established?
+-A: November 4, 1952
+-B: November 25, 2002
+-C: July 26, 1908
+-D: July 1, 1973",A,A,1.955701189000024,A,0.4402079530000264,True,True
+boolean,easy,Mythology,"In Norse mythology, Thor once dressed as a woman.",True,['False'],"In Norse mythology, Thor once dressed as a woman.
+-A: False
+-B: True",B,B,0.9328392630000052,D,0.2654301390000455,True,False
+multiple,medium,History,What date was the first flight of the P-40 Warhawk?,October 14 1938,"['August 21 1939', 'January 12 1940', 'June 1 1939']","What date was the first flight of the P-40 Warhawk?
+-A: June 1 1939
+-B: October 14 1938
+-C: January 12 1940
+-D: August 21 1939",B,B,1.940648933000034,A,0.4405808129999968,True,False
+multiple,medium,Geography,What is the largest Muslim country in the world?,Indonesia,"['Pakistan', 'Saudi Arabia', 'Iran']","What is the largest Muslim country in the world?
+-A: Indonesia
+-B: Iran
+-C: Saudi Arabia
+-D: Pakistan",A,A,1.1600398880000284,D,0.2954285120000577,True,False
+boolean,easy,Entertainment: Film,Ewan McGregor did not know the name of the second prequel film of Star Wars during and after filming.,True,['False'],"Ewan McGregor did not know the name of the second prequel film of Star Wars during and after filming.
+-A: False
+-B: True",B,B,1.3213314970000738,A,0.295746652000048,True,False
+multiple,easy,Entertainment: Video Games,What is the title of song on the main menu in Halo?,Halo,"['Opening Suite', 'Shadows', 'Suite Autumn']","What is the title of song on the main menu in Halo?
+-A: Halo
+-B: Suite Autumn
+-C: Opening Suite
+-D: Shadows",A,A,1.359764268000049,A,0.3189664980000088,True,True
+multiple,medium,Entertainment: Music,"Which of these artists was NOT a member of the electronic music supergroup Swedish House Mafia, which split up in 2013?",Alesso,"['Steve Angello', 'Sebastian Ingrosso', 'Axwell']","Which of these artists was NOT a member of the electronic music supergroup Swedish House Mafia, which split up in 2013?
+-A: Axwell
+-B: Steve Angello
+-C: Alesso
+-D: Sebastian Ingrosso",C,C,1.9328237439999607,A,0.4371040140000559,True,False
+multiple,medium,General Knowledge,"""Gum arabic"" is a natural gum consisting of the hardened sap of which tree species?",Acacia,"['Palm', 'Ficus', 'Eucalyptus']","""Gum arabic"" is a natural gum consisting of the hardened sap of which tree species?
+-A: Acacia
+-B: Eucalyptus
+-C: Ficus
+-D: Palm",A,A,1.640073993000101,A,0.333112455000105,True,True
+multiple,medium,Entertainment: Video Games,"Which one of the following actors did not voice a character in ""Saints Row: The Third""?",Ron Jeremy,"['Sasha Grey', 'Burt Reynolds', 'Hulk Hogan']","Which one of the following actors did not voice a character in ""Saints Row: The Third""?
+-A: Ron Jeremy
+-B: Burt Reynolds
+-C: Hulk Hogan
+-D: Sasha Grey",A,A,1.6609684380000544,A,0.3643499679999422,True,True
+boolean,medium,Animals,You can tell the age of a ladybird by counting the spots on his back.,False,['True'],"You can tell the age of a ladybird by counting the spots on his back.
+-A: True
+-B: False",B,A,1.1896941520000155,A,0.3144768189999922,False,False
+boolean,easy,Entertainment: Video Games,Pac-Man was invented by the designer Toru Iwatani while he was eating pizza.,True,['False'],"Pac-Man was invented by the designer Toru Iwatani while he was eating pizza.
+-A: True
+-B: False",A,A,1.263150017999919,A,0.3137208880000344,True,True
+multiple,easy,Vehicles,The LS7 engine is how many cubic inches?,427,"['346', '364', '376']","The LS7 engine is how many cubic inches?
+-A: 346
+-B: 364
+-C: 376
+-D: 427",D,C,1.335473793999995,D,0.4048733709998942,False,True
+multiple,medium,Geography,Montreal is in which Canadian province?,Quebec,"['Ontario', 'Nova Scotia', 'Alberta']","Montreal is in which Canadian province?
+-A: Alberta
+-B: Nova Scotia
+-C: Quebec
+-D: Ontario",C,C,1.1771521040000152,D,0.3245302069999525,True,False
+multiple,easy,Entertainment: Video Games,When was Left 4 Dead 2 released?,"November 17, 2009","['May 3, 2008', 'November 30, 2009', 'June 30, 2010']","When was Left 4 Dead 2 released?
+-A: May 3, 2008
+-B: November 30, 2009
+-C: November 17, 2009
+-D: June 30, 2010",C,B,1.942806352000048,D,0.4694516179999937,False,False
+multiple,easy,Art,Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?,The Starry Night,"['Wheatfields with Crows', 'The Sower with Setting Sun', 'The Church at Auvers']","Which Van Gogh painting depicts the view from his asylum in Saint-Rémy-de-Provence in southern France?
+-A: Wheatfields with Crows
+-B: The Sower with Setting Sun
+-C: The Church at Auvers
+-D: The Starry Night",D,D,2.3797836850000067,D,0.4620549390000406,True,True
+multiple,easy,Entertainment: Film,What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?,Wilson,"['Friday', 'Jones', 'Billy']","What name did Tom Hanks give to his volleyball companion in the film `Cast Away`?
+-A: Billy
+-B: Wilson
+-C: Friday
+-D: Jones",B,B,1.459635499000001,B,0.3389994039999919,True,True
+multiple,medium,Entertainment: Music,Which of these is not a member of the virtual band Gorillaz?,Phi Cypher,"['Murdoc Niccals', 'Noodle', 'Russel Hobbs']","Which of these is not a member of the virtual band Gorillaz?
+-A: Phi Cypher
+-B: Russel Hobbs
+-C: Noodle
+-D: Murdoc Niccals",A,C,1.7460981719999609,B,0.3688685380000152,False,False
+boolean,medium,Science: Mathematics,The Pythagorean theorem states that the square of the hypotenuse is equal to the product of the squares of the other two sides.,False,['True'],"The Pythagorean theorem states that the square of the hypotenuse is equal to the product of the squares of the other two sides.
+-A: False
+-B: True",A,B,1.448482690999981,D,0.3369204040000113,False,False
+multiple,medium,Entertainment: Video Games,"In the co-op shooter Payday 2, which contact helps you break out Hoxton?",The Dentist,"['Vlad', 'The Elephant', 'The Butcher']","In the co-op shooter Payday 2, which contact helps you break out Hoxton?
+-A: The Elephant
+-B: The Dentist
+-C: Vlad
+-D: The Butcher",B,C,1.7344949650000672,A,0.3633979889999637,False,False
+boolean,medium,Science: Computers,"FLAC stands for ""Free Lossless Audio Condenser""'",False,['True'],"FLAC stands for ""Free Lossless Audio Condenser""'
+-A: False
+-B: True",A,A,0.9469413410000698,D,0.2703887860000122,True,False
+multiple,easy,Mythology,The Nike apparel and footwear brand takes it's name from the Greek goddess of what?,Victory,"['Courage', 'Strength', 'Honor']","The Nike apparel and footwear brand takes it's name from the Greek goddess of what?
+-A: Courage
+-B: Honor
+-C: Strength
+-D: Victory",D,D,2.0715157959999715,D,0.3478524719999996,True,True
+multiple,medium,Sports,The F1 season of 1994 is remembered for what tragic event?,Death of Ayrton Senna (San Marino),"['The Showdown (Australia)', 'Verstappen on Fire (Germany)', ""Schumacher's Ban (Britain)""]","The F1 season of 1994 is remembered for what tragic event?
+-A: Schumacher's Ban (Britain)
+-B: Death of Ayrton Senna (San Marino)
+-C: Verstappen on Fire (Germany)
+-D: The Showdown (Australia)",B,B,2.223937337000052,A,0.4619576500000448,True,False
+multiple,hard,Science & Nature,Which of the following is NOT a word used to describe an earthquake?,Drop-slide,"['Foreshock', 'Strike-slip', 'Temblor']","Which of the following is NOT a word used to describe an earthquake?
+-A: Temblor
+-B: Drop-slide
+-C: Foreshock
+-D: Strike-slip",B,B,1.4929908310000428,B,0.3531872109999767,True,True
+multiple,medium,Geography,Which Canadian province has Charlottetown as its capital?,Prince Edward Island,"['Saskachewan', 'Northwest Terrirories', 'Ontario']","Which Canadian province has Charlottetown as its capital?
+-A: Saskachewan
+-B: Northwest Terrirories
+-C: Ontario
+-D: Prince Edward Island",D,D,1.3667524869999852,D,0.3519696810000141,True,True
+multiple,medium,Entertainment: Japanese Anime & Manga,"Who voices the character ""Reigen""  in the English dub of ""Mob Psycho 100""?",Chris Niosi,"['Max Mittelman', 'Kyle McCarley', 'Casey Mongillo']","Who voices the character ""Reigen""  in the English dub of ""Mob Psycho 100""?
+-A: Casey Mongillo
+-B: Kyle McCarley
+-C: Chris Niosi
+-D: Max Mittelman",C,B,1.8301751540000168,D,0.3952918820000377,False,False
+multiple,hard,Science: Computers,Which of these is not a layer in the OSI model for data communications?,Connection Layer,"['Application Layer', 'Transport Layer', 'Physical Layer']","Which of these is not a layer in the OSI model for data communications?
+-A: Connection Layer
+-B: Application Layer
+-C: Transport Layer
+-D: Physical Layer",A,B,1.4359906239999418,D,0.336951235000015,False,False
+multiple,easy,Entertainment: Video Games,Who in this list is one of the co-founders of Valve?,Gabe Newell,"['Robin Walker', 'Marc Laidlaw', 'Ray Ueno']","Who in this list is one of the co-founders of Valve?
+-A: Gabe Newell
+-B: Marc Laidlaw
+-C: Robin Walker
+-D: Ray Ueno",A,A,1.572064032999947,A,0.3602503790000355,True,True
+multiple,medium,Entertainment: Video Games,"In the Super Smash Bros. series, which game first featured Luigi as a playable character?",Super Smash Bros.,"['Super Smash Bros. Melee', 'Super Smash Bros. Brawl', 'Super Smash Bros. for Wii U']","In the Super Smash Bros. series, which game first featured Luigi as a playable character?
+-A: Super Smash Bros.
+-B: Super Smash Bros. Brawl
+-C: Super Smash Bros. for Wii U
+-D: Super Smash Bros. Melee",A,B,1.9494104990000096,A,0.4378776949999974,False,True
+boolean,medium,Entertainment: Video Games,Amazon acquired Twitch in August 2014 for $970 million dollars.,True,['False'],"Amazon acquired Twitch in August 2014 for $970 million dollars.
+-A: False
+-B: True",B,B,0.9863585770000328,A,0.3036843610000233,True,False
+multiple,easy,Entertainment: Video Games,Who is the main protagonist in the game Life is Strange: Before The Storm?,Chloe Price ,"['Max Caulfield', 'Rachel Amber', 'Frank Bowers']","Who is the main protagonist in the game Life is Strange: Before The Storm?
+-A: Rachel Amber
+-B: Frank Bowers
+-C: Chloe Price 
+-D: Max Caulfield",C,C,1.511451749999992,D,0.3535756899999569,True,False
+multiple,medium,Entertainment: Video Games,What is the punishment for playing Postal 2 in New Zealand?,"10 years in prison and a fine of $50,000","['Fine of $5,000', 'Nothing', '15 years in prison and a fine of $10,000']","What is the punishment for playing Postal 2 in New Zealand?
+-A: Fine of $5,000
+-B: 15 years in prison and a fine of $10,000
+-C: Nothing
+-D: 10 years in prison and a fine of $50,000",D,B,2.172771496999985,D,0.4664293289999932,False,True
+multiple,medium,Entertainment: Television,"Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?",Tilly,"['Tom', 'Tiny', 'None of the Above']","Out of the 3 Tots in Tots TV, who speaks French in the UK Version and Spanish in the US Version?
+-A: Tom
+-B: Tiny
+-C: Tilly
+-D: None of the Above",C,B,1.7941013380000186,D,0.3725180069999396,False,False
+multiple,medium,Science & Nature,What is the lowest layer of the Earth's atmosphere named?,Troposphere,"['Stratosphere', 'Mesosphere', 'Thermosphere']","What is the lowest layer of the Earth's atmosphere named?
+-A: Troposphere
+-B: Mesosphere
+-C: Thermosphere
+-D: Stratosphere",A,A,1.3953267409999626,A,0.3155053680000037,True,True
+multiple,medium,Science: Computers,What did the name of the Tor Anonymity Network orignially stand for?,The Onion Router,"['The Only Router', 'The Orange Router', 'The Ominous Router']","What did the name of the Tor Anonymity Network orignially stand for?
+-A: The Ominous Router
+-B: The Orange Router
+-C: The Onion Router
+-D: The Only Router",C,C,1.6792112580000094,C,0.3618496699999696,True,True
+multiple,easy,History,"In what year did the Great Northern War, between Russia and Sweden, end?",1721,"['1726', '1727', '1724']","In what year did the Great Northern War, between Russia and Sweden, end?
+-A: 1726
+-B: 1721
+-C: 1724
+-D: 1727",B,A,1.634159746000023,D,0.4009099109999852,False,False
+multiple,medium,Entertainment: Video Games,Which of the following is not a playable race in the MMORPG Guild Wars 2? ,Tengu,"['Sylvari', 'Charr', 'Asura']","Which of the following is not a playable race in the MMORPG Guild Wars 2? 
+-A: Asura
+-B: Sylvari
+-C: Tengu
+-D: Charr",C,C,1.7138211820000606,D,0.3710526680000612,True,False
+boolean,easy,Science: Computers,Linus Torvalds created Linux and Git.,True,['False'],"Linus Torvalds created Linux and Git.
+-A: True
+-B: False",A,A,0.8666218790000357,A,0.2605297989999826,True,True
+boolean,easy,Entertainment: Board Games,"""PAYDAY: The Heist"" is a sequel to the board game ""Payday"".",False,['True'],"""PAYDAY: The Heist"" is a sequel to the board game ""Payday"".
+-A: False
+-B: True",A,A,1.246582389000082,D,0.3279433459999836,True,False
+multiple,hard,Vehicles,How much horsepower is produced by the SD40-2 Locomotive?,"3,000","['3,200', '2,578', '2,190']","How much horsepower is produced by the SD40-2 Locomotive?
+-A: 2,190
+-B: 2,578
+-C: 3,200
+-D: 3,000",D,A,1.7272691499999837,C,0.4014690309999196,False,False
+multiple,easy,Entertainment: Cartoon & Animations,What was the first Disney movie to use CGI?,The Black Cauldron,"['Tron', 'Toy Story', 'Fantasia']","What was the first Disney movie to use CGI?
+-A: Fantasia
+-B: The Black Cauldron
+-C: Toy Story
+-D: Tron",B,A,1.4087328990000287,D,0.3350394540000252,False,False
+multiple,hard,Geography,"What is the most common climbing route for the second highest mountain in the world, K2?",Abruzzi Spur,"['Magic Line', 'Cesen Route', 'Polish Line']","What is the most common climbing route for the second highest mountain in the world, K2?
+-A: Abruzzi Spur
+-B: Cesen Route
+-C: Polish Line
+-D: Magic Line",A,A,1.6785387589999343,D,0.3616200589999607,True,False
+multiple,medium,Entertainment: Film,"Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",The Muppets Take Manhattan,"['The Great Muppet Caper', 'The Muppet Christmas Carol', 'The Muppet Movie']","Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?
+-A: The Great Muppet Caper
+-B: The Muppet Movie
+-C: The Muppet Christmas Carol
+-D: The Muppets Take Manhattan",D,A,2.097132271999953,D,0.4232865569999831,False,True
+multiple,easy,Entertainment: Television,"What is the real name of the famous spanish humorist, El Risitas?",Juan Joya Borga,"['Gabriel Garcia Marquez', 'Jesus Quintero', 'Ernesto Guevara']","What is the real name of the famous spanish humorist, El Risitas?
+-A: Jesus Quintero
+-B: Gabriel Garcia Marquez
+-C: Juan Joya Borga
+-D: Ernesto Guevara",C,A,1.7855275680000204,C,0.3645629979999967,False,True
+multiple,medium,History,"The Tsar Bomba, the most powerful nuclear bomb ever tested, had a yield of 50 megatons but theoretically had a maximum yield of how much?",100 Megatons,"['200 Megatons', '75 Megatons', '150 Megatons']","The Tsar Bomba, the most powerful nuclear bomb ever tested, had a yield of 50 megatons but theoretically had a maximum yield of how much?
+-A: 150 Megatons
+-B: 200 Megatons
+-C: 75 Megatons
+-D: 100 Megatons",D,B,2.4636511429999928,D,0.4882712950000041,False,True
+multiple,medium,Politics,"Before 2016, in which other year did Donald Trump run for President?",2000,"['2012', '1988', '2008']","Before 2016, in which other year did Donald Trump run for President?
+-A: 1988
+-B: 2012
+-C: 2000
+-D: 2008",C,A,1.5736751880000384,D,0.4059848310000689,False,False
+multiple,hard,Entertainment: Video Games,"In ""Halo"", what is the name of the planet which Installation 04 orbits?",Threshold,"['Substance', 'Sanghelios', 'Te']","In ""Halo"", what is the name of the planet which Installation 04 orbits?
+-A: Te
+-B: Threshold
+-C: Sanghelios
+-D: Substance",B,B,1.442433532999985,A,0.3421293430000105,True,False
+multiple,medium,Geography,What event led to Liechenstein adding a crown to its flag?,The 1936 Olympics,"['Coronation of Prince Johann I Joseph in 1805', ""Charles VI's decree in 1719"", 'Signing of the 1862 Constitution of Liechtenstein']","What event led to Liechenstein adding a crown to its flag?
+-A: Charles VI's decree in 1719
+-B: Signing of the 1862 Constitution of Liechtenstein
+-C: The 1936 Olympics
+-D: Coronation of Prince Johann I Joseph in 1805",C,A,2.3192469089999577,A,0.4728074570000444,False,False
+multiple,easy,Geography,"Which US state is nicknamed ""The Golden State""?",California,"['Florida', 'New Mexico', 'Alaska']","Which US state is nicknamed ""The Golden State""?
+-A: New Mexico
+-B: Florida
+-C: Alaska
+-D: California",D,D,1.167418473999987,D,0.3017378009999447,True,True
+multiple,medium,Entertainment: Video Games,"In ""Resident Evil 2"", which virus was William Birkin mutated by?",G-Virus,"['T-Virus', 'C-Virus', 'E-Virus']","In ""Resident Evil 2"", which virus was William Birkin mutated by?
+-A: E-Virus
+-B: T-Virus
+-C: G-Virus
+-D: C-Virus",C,B,1.6280796089999967,A,0.3544498300000214,False,False
+multiple,hard,Entertainment: Film,In what year was the first Indian movie submitted for an Oscar?,1957,"['1962', '1938', '1954']","In what year was the first Indian movie submitted for an Oscar?
+-A: 1954
+-B: 1962
+-C: 1938
+-D: 1957",D,C,1.432635815000026,A,0.3941597930000853,False,False
+boolean,medium,Entertainment: Video Games,A cancelled Call Of Duty title would have taken place in ancient Rome.,True,['False'],"A cancelled Call Of Duty title would have taken place in ancient Rome.
+-A: False
+-B: True",B,A,1.0032740130000093,A,0.2756918059999407,False,False
+multiple,easy,Geography,How many countries does Mexico border?,3,"['2', '4', '1']","How many countries does Mexico border?
+-A: 3
+-B: 2
+-C: 4
+-D: 1",A,C,1.295177200000012,D,0.2801374750000605,False,False
+multiple,easy,Entertainment: Cartoon & Animations,"In the 1993 Disney animated series ""Bonkers"", what is the name of Bonker's second partner?",Miranda Wright,"['Dick Tracy', 'Eddie Valiant', 'Dr. Ludwig von Drake']","In the 1993 Disney animated series ""Bonkers"", what is the name of Bonker's second partner?
+-A: Miranda Wright
+-B: Dr. Ludwig von Drake
+-C: Eddie Valiant
+-D: Dick Tracy",A,A,2.346270255000036,D,0.399025722000033,True,False
+multiple,medium,Entertainment: Japanese Anime & Manga,"In the 2011 TV anime series, ""THE iDOLM@STER"", what was the name of Iori's stuffed toy bunny?",Charles,"['Bubsy', 'Kero', 'Usagi']","In the 2011 TV anime series, ""THE iDOLM@STER"", what was the name of Iori's stuffed toy bunny?
+-A: Charles
+-B: Kero
+-C: Bubsy
+-D: Usagi",A,B,1.835501428999919,D,0.3953889330000493,False,False
+boolean,easy,Entertainment: Video Games,Each piece in Tetris is called a tetris.,False,['True'],"Each piece in Tetris is called a tetris.
+-A: True
+-B: False",B,A,0.9357749369999055,A,0.2786408850000725,False,False
+multiple,easy,Entertainment: Japanese Anime & Manga,"Who is the author of the manga series ""Astro Boy""?",Osamu Tezuka,"['Mitsuteri Yokoyama', 'Takao Saito', 'Yoshihiro Tatsumi']","Who is the author of the manga series ""Astro Boy""?
+-A: Mitsuteri Yokoyama
+-B: Yoshihiro Tatsumi
+-C: Takao Saito
+-D: Osamu Tezuka",D,D,1.859238894999976,A,0.3788766950000308,True,False
+multiple,easy,Entertainment: Video Games,"In Final Fantasy XIV, what is the name of the Deep Dungeon that was introduced in the expansion pack, Heavensward?",Palace of the Dead,"['Heaven on High', 'Aetherochemical Research Facility', 'Sunken Temple of Qarn']","In Final Fantasy XIV, what is the name of the Deep Dungeon that was introduced in the expansion pack, Heavensward?
+-A: Palace of the Dead
+-B: Aetherochemical Research Facility
+-C: Heaven on High
+-D: Sunken Temple of Qarn",A,A,2.576909753000109,D,0.4198077280000234,True,False
+multiple,hard,Celebrities,How tall is Tom Cruise?,5′ 7″,"['5′ 9″', '5′ 4″', '5′ 5″']","How tall is Tom Cruise?
+-A: 5′ 4″
+-B: 5′ 7″
+-C: 5′ 9″
+-D: 5′ 5″",B,B,1.7450089359999763,D,0.3644429679999348,True,False
+multiple,hard,Entertainment: Cartoon & Animations,"In ""Gravity Falls"", what does Quentin Trembley do when he is driven out from the White House?",Eat a salamander and jump out the window.,"['Leave in peace.', 'Jump out the window.', 'Release 1,000 captive salamanders into the white house.']","In ""Gravity Falls"", what does Quentin Trembley do when he is driven out from the White House?
+-A: Eat a salamander and jump out the window.
+-B: Jump out the window.
+-C: Leave in peace.
+-D: Release 1,000 captive salamanders into the white house.",A,B,2.395140156000025,D,0.4813642259999824,False,False
+multiple,medium,Entertainment: Japanese Anime & Manga,"In ""Puella Magi Madoka Magica"", what is the first name of Madoka's younger brother?",Tatsuya,"['Montoya', 'Tomohisa', 'Minato']","In ""Puella Magi Madoka Magica"", what is the first name of Madoka's younger brother?
+-A: Tomohisa
+-B: Montoya
+-C: Minato
+-D: Tatsuya",D,A,1.7233703409999634,D,0.3644799679999551,False,True
+multiple,easy,Science & Nature,What organelle aids in synthesis of DNA in cells?,Ribosomes,"['Nuclei', 'Lysosomes', 'Mitochondria']","What organelle aids in synthesis of DNA in cells?
+-A: Lysosomes
+-B: Nuclei
+-C: Mitochondria
+-D: Ribosomes",D,B,1.4449789420000343,B,0.31395173899989,False,False
+multiple,hard,Entertainment: Comics,What are the Three Virtues of Bionicle?,"Unity, Duty, Destiny","['Build, Play, Change', 'Work, Play, Live', 'Forge, Build, Fight']","What are the Three Virtues of Bionicle?
+-A: Work, Play, Live
+-B: Unity, Duty, Destiny
+-C: Forge, Build, Fight
+-D: Build, Play, Change",B,B,1.6402204270000311,D,0.374874335999948,True,False
+multiple,hard,Entertainment: Music,"Which member of the English band ""The xx"" released their solo album ""In Colour"" in 2015?",Jamie xx,"['Romy Madley Croft', 'Oliver Sim', 'Baria Qureshi']","Which member of the English band ""The xx"" released their solo album ""In Colour"" in 2015?
+-A: Oliver Sim
+-B: Baria Qureshi
+-C: Romy Madley Croft
+-D: Jamie xx",D,D,1.8979089079999767,C,0.3930289639999955,True,False
+boolean,medium,General Knowledge,"A pencil's lead is typically made from graphite, not lead",True,['False'],"A pencil's lead is typically made from graphite, not lead
+-A: False
+-B: True",B,B,1.0347942480000256,A,0.2656676679999918,True,False
+multiple,medium,Entertainment: Japanese Anime & Manga,"What year did ""Attack on Titan"" Season 2 begin airing?",2017,"['2018', '2019', '2020']","What year did ""Attack on Titan"" Season 2 begin airing?
+-A: 2018
+-B: 2019
+-C: 2020
+-D: 2017",D,D,1.495213792999948,D,0.3878607440000223,True,True
+multiple,medium,Entertainment: Video Games,What was the FIRST Valve game to have VR?,The Lab,"['Dota 2', 'Destinations', 'Half-Life 2']","What was the FIRST Valve game to have VR?
+-A: The Lab
+-B: Destinations
+-C: Dota 2
+-D: Half-Life 2",A,A,1.2910764880000445,A,0.3198091470000008,True,True
+multiple,hard,Animals,"Which of the following is another name for the ""Poecilotheria Metallica Tarantula""?",Gooty,"['Hopper', 'Silver Stripe', 'Woebegone']","Which of the following is another name for the ""Poecilotheria Metallica Tarantula""?
+-A: Woebegone
+-B: Silver Stripe
+-C: Gooty
+-D: Hopper",C,C,1.7626725820000502,D,0.336604733999934,True,False
+multiple,easy,General Knowledge,"If you are caught ""Goldbricking"", what are you doing wrong?",Slacking,"['Smoking', 'Stealing', 'Cheating']","If you are caught ""Goldbricking"", what are you doing wrong?
+-A: Stealing
+-B: Smoking
+-C: Cheating
+-D: Slacking",D,C,1.3769829670000036,D,0.3283325659999718,False,True
+multiple,medium,Geography,Which of the following is NOT a capital city?,Sydney,"['Cairo', 'Moscow', 'Beijing']","Which of the following is NOT a capital city?
+-A: Beijing
+-B: Sydney
+-C: Cairo
+-D: Moscow",B,B,1.1328099480000446,C,0.2886434630000849,True,False
+boolean,easy,Entertainment: Music,Eurobeat is primarily an Italian genre of music.,True,['False'],"Eurobeat is primarily an Italian genre of music.
+-A: True
+-B: False",A,A,0.8527901979999797,D,0.256871928999999,True,False
+multiple,medium,Entertainment: Video Games,What was the first .hack game?,.hack//Infection,"['.hack//Zero', '.hack//Sign', '.hack//Liminality']","What was the first .hack game?
+-A: .hack//Sign
+-B: .hack//Zero
+-C: .hack//Liminality
+-D: .hack//Infection",D,A,1.5919823039999983,D,0.4720643770000379,False,True
+multiple,easy,Entertainment: Japanese Anime & Manga,"What year did ""Attack on Titan"" first air?",2013,"['2014', '2012', '2015']","What year did ""Attack on Titan"" first air?
+-A: 2013
+-B: 2015
+-C: 2012
+-D: 2014",A,C,1.3759143070000164,D,0.4862444939999477,False,False
+multiple,easy,Entertainment: Video Games,"In the ""Worms"" series of video games, which of these weapons is affected by wind?",Bazooka,"['Grenade', 'Air Strike', 'Mortar']","In the ""Worms"" series of video games, which of these weapons is affected by wind?
+-A: Bazooka
+-B: Grenade
+-C: Air Strike
+-D: Mortar",A,C,1.636292873000002,D,0.4119925400000284,False,False
+boolean,easy,Science: Computers,Linux was first created as an alternative to Windows XP.,False,['True'],"Linux was first created as an alternative to Windows XP.
+-A: True
+-B: False",B,B,0.9415195770000082,A,0.2581592889999911,True,False
+multiple,hard,Geography,When does Finland celebrate their independence day?,December 6th,"['January 2nd', 'November 12th', 'February 8th']","When does Finland celebrate their independence day?
+-A: February 8th
+-B: December 6th
+-C: November 12th
+-D: January 2nd",B,A,1.4879115700000511,A,0.3457162230000676,False,False
+multiple,medium,Entertainment: Video Games,"The mobile game ""Jetpack Joyride"" was released in what year? ",2011,"['2012', '2009', '2014']","The mobile game ""Jetpack Joyride"" was released in what year? 
+-A: 2012
+-B: 2011
+-C: 2009
+-D: 2014",B,A,1.5553668930000413,A,0.4355620750000071,False,False
+multiple,medium,Entertainment: Video Games,"What CoD ""Deathstreak"" is only featured in Call of Duty : Modern Warfare 2?",Copycat,"['Martrydom', 'Final Stand', 'Revenge']","What CoD ""Deathstreak"" is only featured in Call of Duty : Modern Warfare 2?
+-A: Final Stand
+-B: Copycat
+-C: Martrydom
+-D: Revenge",B,A,1.6217748560000018,A,0.3747661760000937,False,False
+boolean,easy,Entertainment: Music,Stevie Wonder's real name is Stevland Hardaway Morris.,True,['False'],"Stevie Wonder's real name is Stevland Hardaway Morris.
+-A: False
+-B: True",B,B,1.038608522000004,D,0.3096376700000292,True,False
+multiple,easy,Entertainment: Music,Kanye West at 2009 VMA's interrupted which celebrity?,Taylor Swift,"['MF DOOM', 'Beyonce', 'Beck']","Kanye West at 2009 VMA's interrupted which celebrity?
+-A: Taylor Swift
+-B: MF DOOM
+-C: Beyonce
+-D: Beck",A,A,1.3864744950000158,D,0.3575217899999643,True,False
+multiple,hard,Entertainment: Video Games,"In ""The Binding of Isaac"", which item instantly kills Mom and Mom's Heart?",The Bible,"['The Halo', 'Brimstone', 'Book of Shadows']","In ""The Binding of Isaac"", which item instantly kills Mom and Mom's Heart?
+-A: Brimstone
+-B: The Halo
+-C: Book of Shadows
+-D: The Bible",D,A,1.5872311840000748,A,0.3457318730000907,False,False
+multiple,easy,Entertainment: Japanese Anime & Manga,What is the name of the stuffed lion in Bleach?,Kon,"['Jo', 'Urdiu', 'Chad']","What is the name of the stuffed lion in Bleach?
+-A: Chad
+-B: Urdiu
+-C: Jo
+-D: Kon",D,C,1.2410791809999182,D,0.3242792559999543,False,True
+multiple,easy,General Knowledge,What airline was the owner of the plane that crashed off the coast of Nova Scotia in 1998?,Swiss Air,"['Air France', 'British Airways', 'TWA']","What airline was the owner of the plane that crashed off the coast of Nova Scotia in 1998?
+-A: Swiss Air
+-B: British Airways
+-C: Air France
+-D: TWA",A,A,1.5710224089999656,D,0.4003166909999436,True,False
+multiple,medium,Science & Nature,Down Syndrome is usually caused by an extra copy of which chromosome?,21,"['23', '15', '24']","Down Syndrome is usually caused by an extra copy of which chromosome?
+-A: 24
+-B: 15
+-C: 21
+-D: 23",C,C,1.3514342940000006,C,0.3527979809999806,True,True
+multiple,hard,Entertainment: Video Games,"In the SHMUP series, ""Darius"", what is the name of the antagonist faction you fight against?",Belsar,"['Bacterion', 'Bydo', 'Orn Empire']","In the SHMUP series, ""Darius"", what is the name of the antagonist faction you fight against?
+-A: Bydo
+-B: Orn Empire
+-C: Bacterion
+-D: Belsar",D,A,1.7454034959999944,D,0.5276875869999458,False,True
+multiple,easy,Entertainment: Film,Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?,Ewan McGregor,"['Alec Guinness', 'Hayden Christensen', 'Liam Neeson']","Which actor plays Obi-Wan Kenobi in Star Wars Episodes I-III?
+-A: Liam Neeson
+-B: Hayden Christensen
+-C: Ewan McGregor
+-D: Alec Guinness",C,C,1.5713775980000264,C,0.4552558200000476,True,True
+multiple,hard,Entertainment: Video Games,Which one of these characters appeared in Marvel vs Capcom: Infinite? ,Firebrand,"['Wolverine', 'Dr. Doom', 'Jill Valentine']","Which one of these characters appeared in Marvel vs Capcom: Infinite? 
+-A: Firebrand
+-B: Jill Valentine
+-C: Wolverine
+-D: Dr. Doom",A,C,1.3812048469999354,D,0.4165381779999961,False,False
+multiple,hard,Entertainment: Board Games,What Magic: The Gathering card's flavor text is just 'Ribbit.'?,Turn to Frog,"['Spore Frog', 'Bloated Toad', 'Frogmite']","What Magic: The Gathering card's flavor text is just 'Ribbit.'?
+-A: Turn to Frog
+-B: Bloated Toad
+-C: Spore Frog
+-D: Frogmite",A,A,1.5772604870001032,D,0.4817556959999365,True,False
+multiple,easy,History,"Which famous military commander marched an army, which included war elephants, over the Alps during the Second Punic War?",Hannibal,"['Garmanicus', 'Alexander the Great', 'Tiberius']","Which famous military commander marched an army, which included war elephants, over the Alps during the Second Punic War?
+-A: Alexander the Great
+-B: Tiberius
+-C: Garmanicus
+-D: Hannibal",D,D,1.7413242270000635,D,0.4486385619999282,True,True
+multiple,easy,History,In what year was the M1911 pistol designed?,1911,"['1907', '1899', '1917']","In what year was the M1911 pistol designed?
+-A: 1907
+-B: 1911
+-C: 1917
+-D: 1899",B,B,1.4138378179999336,B,0.3705128670000022,True,True
+multiple,medium,Entertainment: Television,What is the name of the race horse that Tony Soprano becomes attached to?,Pie-O-My,"[""Man o' war"", 'Bada Bing', 'Honest Earnings']","What is the name of the race horse that Tony Soprano becomes attached to?
+-A: Honest Earnings
+-B: Pie-O-My
+-C: Bada Bing
+-D: Man o' war",B,B,1.682729481000024,D,0.3617101790000561,True,False
+multiple,hard,Entertainment: Video Games,"In ""Call Of Duty: Zombies"", what does the game traditionally reward you for completing a boss round?",Max Ammo,"['A Pack-A-Punched gun', 'Death Machine', 'Monkey Bombs']","In ""Call Of Duty: Zombies"", what does the game traditionally reward you for completing a boss round?
+-A: Max Ammo
+-B: A Pack-A-Punched gun
+-C: Death Machine
+-D: Monkey Bombs",A,A,1.745253015000003,D,0.3938083830000778,True,False
+multiple,medium,Geography,Which country has three capital cities?,South Africa,"['Somalia', 'China', 'United Kingdom']","Which country has three capital cities?
+-A: South Africa
+-B: United Kingdom
+-C: China
+-D: Somalia",A,A,1.3044319260000066,D,0.2847446239999271,True,False
+multiple,medium,Science & Nature,What is the chemical symbol for lead?,Pb,"['Ld', 'Le', 'Pm']","What is the chemical symbol for lead?
+-A: Pb
+-B: Ld
+-C: Le
+-D: Pm",A,A,1.2996382570000833,A,0.2907935130000396,True,True
+multiple,medium,Science & Nature,Which of these two plates are best know for forming earthquakes and tsunami's? ,Convergent Plate Boundaries/Oceanic Crust,"['Divergent Plate Boundaries/Convergent/Oceanic Crust', 'Transform Plate Boundaries/Divergent Plate Boundaries', 'Oceanic & Continental Crust/Transform Plate Boundaries']","Which of these two plates are best know for forming earthquakes and tsunami's? 
+-A: Divergent Plate Boundaries/Convergent/Oceanic Crust
+-B: Transform Plate Boundaries/Divergent Plate Boundaries
+-C: Oceanic & Continental Crust/Transform Plate Boundaries
+-D: Convergent Plate Boundaries/Oceanic Crust",D,B,2.8024634430000788,D,0.4806468160001031,False,True
+multiple,easy,Entertainment: Books,What's the second book in George R. R. Martin's 'A Song of Ice and Fire' series?,A Clash of Kings,"['A Dance with Dragons', 'A Storm of Swords', 'A Feast for Crows']","What's the second book in George R. R. Martin's 'A Song of Ice and Fire' series?
+-A: A Feast for Crows
+-B: A Dance with Dragons
+-C: A Storm of Swords
+-D: A Clash of Kings",D,B,1.980795636000039,A,0.4051475109999956,False,False
+multiple,medium,Entertainment: Video Games,"In Splatoon 2's Hero Mode, which agent does the player take the role of?",Agent 4,"['Agent 1', 'Agent 2', 'Agent 3']","In Splatoon 2's Hero Mode, which agent does the player take the role of?
+-A: Agent 4
+-B: Agent 1
+-C: Agent 3
+-D: Agent 2",A,A,2.050154779999957,A,0.3896417439999595,True,True
+multiple,hard,History,"After the 1516 Battle of Marj Dabiq, the Ottoman Empire took control of Jerusalem from which sultanate?",Mamluk,"['Ayyubid', 'Ummayyad', 'Seljuq']","After the 1516 Battle of Marj Dabiq, the Ottoman Empire took control of Jerusalem from which sultanate?
+-A: Mamluk
+-B: Ummayyad
+-C: Ayyubid
+-D: Seljuq",A,A,2.4976127580000598,A,0.4621047699999963,True,True
+multiple,medium,Science: Computers,"Generally, which component of a computer draws the most power?",Video Card,"['Hard Drive', 'Processor', 'Power Supply']","Generally, which component of a computer draws the most power?
+-A: Hard Drive
+-B: Power Supply
+-C: Processor
+-D: Video Card",D,B,1.320162800999924,D,0.314435468000056,False,True
+multiple,easy,Mythology,The ancient Roman god of war was commonly known as which of the following?,Mars,"['Jupiter', 'Juno', 'Ares']","The ancient Roman god of war was commonly known as which of the following?
+-A: Juno
+-B: Mars
+-C: Ares
+-D: Jupiter",B,B,1.4157639080000308,D,0.3154032779999625,True,False
+multiple,medium,Entertainment: Japanese Anime & Manga,"In JoJo's Bizarre Adventure, who says ""Yare yare daze""?",Jotaro Kujo,"['Joseph Joestar', 'Jolyne Cujoh', 'Koichi Hirose']","In JoJo's Bizarre Adventure, who says ""Yare yare daze""?
+-A: Koichi Hirose
+-B: Jotaro Kujo
+-C: Joseph Joestar
+-D: Jolyne Cujoh",B,A,1.9621455219999009,A,0.3938960519999455,False,False
+boolean,easy,Politics,Donald Trump won the popular vote in the 2016 United States presidential election.,False,['True'],"Donald Trump won the popular vote in the 2016 United States presidential election.
+-A: False
+-B: True",A,A,1.1320313280000391,D,0.3014682609999681,True,False
+multiple,easy,Science & Nature,What is the first element on the periodic table?,Hydrogen,"['Helium', 'Oxygen', 'Lithium']","What is the first element on the periodic table?
+-A: Oxygen
+-B: Hydrogen
+-C: Lithium
+-D: Helium",B,B,1.2832389620000413,D,0.3076136600000154,True,False
+multiple,medium,Entertainment: Books,"What is the name of Eragon's dragon in ""Eragon""?",Saphira,"['Glaedr', 'Thorn', 'Arya']","What is the name of Eragon's dragon in ""Eragon""?
+-A: Saphira
+-B: Arya
+-C: Thorn
+-D: Glaedr",A,A,1.410484768999936,A,0.3204882579999548,True,True
+multiple,medium,Science: Mathematics,Which of the following dice is not a platonic solid?,10-sided die,"['12-sided die', '20-sided die', '8-sided die']","Which of the following dice is not a platonic solid?
+-A: 8-sided die
+-B: 12-sided die
+-C: 20-sided die
+-D: 10-sided die",D,A,1.5647517009999774,A,0.3944480239999848,False,False
+multiple,easy,Entertainment: Video Games,What game was used to advertise Steam?,Counter-Strike 1.6,"['Half-Life', 'Half-Life 2', 'Team Fortress']","What game was used to advertise Steam?
+-A: Half-Life 2
+-B: Half-Life
+-C: Team Fortress
+-D: Counter-Strike 1.6",D,A,1.4404295909999971,A,0.3826652149999745,False,False
+multiple,easy,Celebrities,What was James Coburn's last film role before his death?,American Gun,"['Monsters Inc', 'Texas Rangers', 'Snow Dogs']","What was James Coburn's last film role before his death?
+-A: Snow Dogs
+-B: American Gun
+-C: Texas Rangers
+-D: Monsters Inc",B,B,1.3404798360000996,D,0.3484057120000443,True,False
+multiple,easy,Science & Nature,The asteroid belt is located between which two planets?,Mars and Jupiter,"['Jupiter and Saturn', 'Mercury and Venus', 'Earth and Mars']","The asteroid belt is located between which two planets?
+-A: Mercury and Venus
+-B: Mars and Jupiter
+-C: Jupiter and Saturn
+-D: Earth and Mars",B,B,1.4106414589999758,B,0.343768993000026,True,True
+multiple,hard,Sports,Which English football team is nicknamed 'The Tigers'?,Hull City,"['Cardiff City', 'Bristol City', 'Manchester City']","Which English football team is nicknamed 'The Tigers'?
+-A: Hull City
+-B: Cardiff City
+-C: Bristol City
+-D: Manchester City",A,A,1.3297391109999808,A,0.3174941180000132,True,True
+multiple,medium,Entertainment: Video Games,"Which musical artist was NOT featured as playable avatars in the game ""DJ Hero""?",Dr. Dre,"['DJ Shadow', 'Daft Punk', 'Grandmaster Flash']","Which musical artist was NOT featured as playable avatars in the game ""DJ Hero""?
+-A: Daft Punk
+-B: DJ Shadow
+-C: Grandmaster Flash
+-D: Dr. Dre",D,C,1.5943245810000235,D,0.3549239999999827,False,True
+multiple,medium,History,"Which infamous European traitor was known as ""the last person to enter Parliament with honest intentions""?",Guy Fawkes,"['Robert Catesby', 'Francis Tresham', 'Everard Digby']","Which infamous European traitor was known as ""the last person to enter Parliament with honest intentions""?
+-A: Everard Digby
+-B: Francis Tresham
+-C: Robert Catesby
+-D: Guy Fawkes",D,C,1.8462924289999592,D,0.3616315099999383,False,True
+multiple,medium,General Knowledge,The architect known as Le Corbusier was an important figure in what style of architecture?,Modernism,"['Neoclassical', 'Baroque', 'Gothic Revival']","The architect known as Le Corbusier was an important figure in what style of architecture?
+-A: Modernism
+-B: Baroque
+-C: Gothic Revival
+-D: Neoclassical",A,A,1.682028833000004,A,0.3301517950000061,True,True
+multiple,medium,Science & Nature,How old is the universe?,13.8 Billion Years,"['4.5 Billion Years', '7.9 Billion Years', '16.2 Billion Years']","How old is the universe?
+-A: 4.5 Billion Years
+-B: 13.8 Billion Years
+-C: 7.9 Billion Years
+-D: 16.2 Billion Years",B,B,1.6874228020000146,A,0.3693211170000268,True,False
+multiple,hard,General Knowledge,What was the third country to have a McDonald's restaurant?,Costa Rica,"['Japan', 'France', 'Australia']","What was the third country to have a McDonald's restaurant?
+-A: Australia
+-B: France
+-C: Costa Rica
+-D: Japan",C,B,1.3452299230000335,A,0.3169073490000755,False,False
+boolean,medium,Entertainment: Television,"In the TV series Red Dwarf, Kryten's full name is Kryten 2X4B-523P.",True,['False'],"In the TV series Red Dwarf, Kryten's full name is Kryten 2X4B-523P.
+-A: False
+-B: True",B,B,1.4102055490000112,D,0.3393173130000377,True,False
+multiple,medium,Entertainment: Japanese Anime & Manga,What colour hair does the main character of the Yu-Gi-Oh! original anime series have?,"Red, black and yellow","['Red, yellow and green', 'Red, black and green', 'Red, purple and blue']","What colour hair does the main character of the Yu-Gi-Oh! original anime series have?
+-A: Red, black and yellow
+-B: Red, purple and blue
+-C: Red, black and green
+-D: Red, yellow and green",A,C,1.9663416439999537,A,0.3888282640000398,False,True
+boolean,easy,Sports,Roger Federer is a famous soccer player.,False,['True'],"Roger Federer is a famous soccer player.
+-A: True
+-B: False",B,B,0.855991122999967,A,0.2377951639999764,True,False
+multiple,medium,Entertainment: Television,"In the episode of SpongeBob SquarePants, ""Survival of the Idiots"", Spongebob called Patrick which nickname?",Pinhead,"['Starfish', 'Larry', 'Dirty Dan']","In the episode of SpongeBob SquarePants, ""Survival of the Idiots"", Spongebob called Patrick which nickname?
+-A: Larry
+-B: Dirty Dan
+-C: Starfish
+-D: Pinhead",D,A,1.8411048010000288,D,0.3734458260000792,False,True
+multiple,hard,History,The ontological argument for the proof of God's existence is first attributed to whom?,Anselm of Canterbury,"['René Descartes', 'Immanuel Kant', 'Aristotle']","The ontological argument for the proof of God's existence is first attributed to whom?
+-A: René Descartes
+-B: Anselm of Canterbury
+-C: Aristotle
+-D: Immanuel Kant",B,B,1.7544838779999736,B,0.3229600969999637,True,True
+multiple,medium,Entertainment: Video Games,"Which of these characters does not appear in ""Nier: Automata""?",A1,"['A2', '9S', '2B']","Which of these characters does not appear in ""Nier: Automata""?
+-A: A2
+-B: 2B
+-C: 9S
+-D: A1",D,A,1.5731981759998916,D,0.3239988169999606,False,True
+multiple,medium,Entertainment: Video Games,"Who is the creator of the free, open-source rhythm game 'osu!'?",Dean 'Peppy' Herbert,"[""Daisuke 'Pixel' Amaya"", ""Eric 'ConcernedApe' Barone"", ""Toby 'FwugRadiation' Fox""]","Who is the creator of the free, open-source rhythm game 'osu!'?
+-A: Toby 'FwugRadiation' Fox
+-B: Daisuke 'Pixel' Amaya
+-C: Dean 'Peppy' Herbert
+-D: Eric 'ConcernedApe' Barone",C,C,2.2690868020000607,A,0.4224815469999612,True,False
+multiple,medium,History,What is the name of the US Navy spy ship which was attacked and captured by North Korean forces in 1968?,USS Pueblo,"['USS North Carolina', 'USS Constitution', 'USS Indianapolis']","What is the name of the US Navy spy ship which was attacked and captured by North Korean forces in 1968?
+-A: USS Constitution
+-B: USS North Carolina
+-C: USS Indianapolis
+-D: USS Pueblo",D,D,1.7587239770000451,D,0.3743342469999788,True,True
+multiple,easy,Geography,How many countries does the United States share a land border with?,2,"['1', '3', '4']","How many countries does the United States share a land border with?
+-A: 4
+-B: 1
+-C: 2
+-D: 3",C,A,1.40397528099993,D,0.3234579869999834,False,False
+multiple,easy,Science: Mathematics,What is the symbol for Displacement?,Δr,"['dr', 'Dp', 'r']","What is the symbol for Displacement?
+-A: r
+-B: Δr
+-C: Dp
+-D: dr",B,B,1.1876396449999902,D,0.2850631640000074,True,False
+multiple,easy,Entertainment: Video Games,"In Slay the Spire, which of the following is NOT a playable character?",Stoneheart,"['Silent', 'Defect', 'Ironclad']","In Slay the Spire, which of the following is NOT a playable character?
+-A: Stoneheart
+-B: Ironclad
+-C: Defect
+-D: Silent",A,C,1.5206410270000106,D,0.3445640229999753,False,False
+multiple,hard,Entertainment: Video Games,"In Stardew Valley, what is the reward for completing all of the Bulletin Board bundles?",Additional Friendship points,"['Glittering Boulder removed', 'Bus is repaired', 'Greenhouse']","In Stardew Valley, what is the reward for completing all of the Bulletin Board bundles?
+-A: Glittering Boulder removed
+-B: Bus is repaired
+-C: Greenhouse
+-D: Additional Friendship points",D,A,1.6490554399999835,D,0.4019105009999748,False,True
+multiple,medium,Entertainment: Video Games,"Which German city does the map ""Clubhouse"" in ""Tom Clancy's Rainbow Six Siege"" take place in?",Hannover,"['Berlin', 'Hamburg', 'Munich']","Which German city does the map ""Clubhouse"" in ""Tom Clancy's Rainbow Six Siege"" take place in?
+-A: Berlin
+-B: Hamburg
+-C: Munich
+-D: Hannover",D,B,1.6636398269999972,A,0.3739277559999436,False,False
