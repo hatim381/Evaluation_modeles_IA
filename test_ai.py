@@ -30,7 +30,7 @@ def fuse_question_and_label(row):
     return pd.Series([full_text, correct_label])
 
 # Importer les données nettoyées
-df = pd.read_csv("questions_clean.csv")
+df = pd.read_csv("data/questions_clean.csv")
 
 # 🔥 Corriger la colonne incorrect_answers
 df["incorrect_answers"] = df["incorrect_answers"].apply(
@@ -41,7 +41,7 @@ df["incorrect_answers"] = df["incorrect_answers"].apply(
 df[["question_with_choices", "correct_answer_label"]] = df.apply(fuse_question_and_label, axis=1)
 
 # Sauvegarder le résultat
-df.to_csv("questions_with_choices.csv", index=False)
+df.to_csv("data/questions_with_choices.csv", index=False)
 
 # Limiter aux 200 premières questions
 df = df.head(200)
@@ -87,10 +87,17 @@ df["answer_gemma"], df["time_gemma"] = zip(*df["question_with_choices"].apply(
 ))
 
 # Sauvegarder le résultat
-df.to_csv("questions_with_model_answers.csv", index=False)
+df.to_csv("data/questions_with_model_answers.csv", index=False)
 
-# Aperçu
-print(df[["question_with_choices", 
-          "answer_llama3.2", "time_llama3.2", 
-          "answer_deepseek", "time_deepseek", 
-          "answer_gemma", "time_gemma"]].head())
+df = df.rename(columns={
+    "answer_llama3.2": "llama3.2_answer",
+    "time_llama3.2": "llama3.2_response_time",
+    "answer_gemma": "gemma_answer",
+    "time_gemma": "gemma_response_time"
+})
+
+# Comparer les réponses IA avec le label correct
+df["llama3.2_correct"] = df["llama3.2_answer"] == df["correct_answer_label"]
+df["gemma_correct"] = df["gemma_answer"] == df["correct_answer_label"]
+
+df.to_csv("data/benchmark_results.csv", index=False)

@@ -18,15 +18,15 @@ console_handler.setFormatter(formatter)
 logger.addHandler(console_handler)
 
 # Handler fichier
-file_handler = logging.FileHandler("questions_cleaning.log", mode="w")
+file_handler = logging.FileHandler("logs/questions_cleaning.log", mode="w")
 file_handler.setFormatter(formatter)
 logger.addHandler(file_handler)
 
 # =====================
 # Chargement des données
 # =====================
-logger.info("📥 Chargement des données depuis 'questions_raw.csv'...")
-df = pd.read_csv(r"./questions_raw.csv")
+logger.info("📥 Chargement des données depuis 'data/questions_raw.csv'...")
+df = pd.read_csv(r"./data/questions_raw.csv")
 logger.info(f"✅ Données chargées : {len(df)} lignes, {len(df.columns)} colonnes.")
 
 clean_df = df.copy()
@@ -74,7 +74,7 @@ logger.info("✅ Normalisation terminée.")
 # =====================
 # Sauvegarde
 # =====================
-logger.info("💾 Sauvegarde des données nettoyées dans 'questions_clean.csv'...")
-clean_df.to_csv("questions_clean.csv", index=False)
+logger.info("💾 Sauvegarde des données nettoyées dans 'data/questions_clean.csv'...")
+clean_df.to_csv("data/questions_clean.csv", index=False)
 logger.info(f"✅ Fichier 'questions_clean.csv' sauvegardé avec succès ({len(clean_df)} lignes).")
-logger.info("📝 Tous les logs ont également été sauvegardés dans 'questions_cleaning.log'.")
+logger.info("📝 Tous les logs ont également été sauvegardés dans 'logs/questions_cleaning.log'.")

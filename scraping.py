@@ -16,7 +16,7 @@ console_handler.setFormatter(formatter)
 logger.addHandler(console_handler)
 
 # Handler pour un fichier .log
-file_handler = logging.FileHandler("questions_download.log", mode="w")
+file_handler = logging.FileHandler("logs/questions_download.log", mode="w")
 file_handler.setFormatter(formatter)
 logger.addHandler(file_handler)
 
@@ -62,7 +62,7 @@ if token:
     logger.info("Aperçu des données téléchargées :")
     logger.info(f"\n{df.head()}")
 
-    df.to_csv("questions_raw.csv", index=False)
-    logger.info("✅ Fichier 'questions_raw.csv' sauvegardé avec succès.")
+    df.to_csv("data/questions_raw.csv", index=False)
+    logger.info("✅ Fichier 'data/questions_raw.csv' sauvegardé avec succès.")
 else:
     logger.error("❌ Impossible de générer le token")
